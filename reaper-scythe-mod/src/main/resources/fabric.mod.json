@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "reaperscythe",
+  "version": "${version}",
+  "name": "Reaper Scythe",
+  "description": "Adds a Reaper's Scythe with a right-click beam ability.",
+  "authors": ["Example"],
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.reaperscythe.ReaperScytheMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21"
+  }
+}

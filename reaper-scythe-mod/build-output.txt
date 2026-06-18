@@ -1,0 +1,47 @@
+Initialized native services in: C:\Users\Pnut and his BF\.gradle\native
+Initialized jansi services in: C:\Users\Pnut and his BF\.gradle\native
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.12/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Starting process 'Gradle build daemon'. Working directory: C:\Users\Pnut and his BF\.gradle\daemon\8.12 Command: C:\Program Files\Eclipse Adoptium\jdk-21.0.7.6-hotspot\bin\java.exe --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.prefs/java.util.prefs=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.api=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.util=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.prefs/java.util.prefs=ALL-UNNAMED --add-opens=java.base/java.nio.charset=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED --add-opens=java.xml/javax.xml.namespace=ALL-UNNAMED -XX:MaxMetaspaceSize=384m -XX:+HeapDumpOnOutOfMemoryError -Xms256m -Xmx512m -Dfile.encoding=UTF-8 -Duser.country=DE -Duser.language=de -Duser.variant -cp C:\Users\Pnut and his BF\.gradle\wrapper\dists\gradle-8.12-bin\cetblhg4pflnnks72fxwobvgv\gradle-8.12\lib\gradle-daemon-main-8.12.jar -javaagent:C:\Users\Pnut and his BF\.gradle\wrapper\dists\gradle-8.12-bin\cetblhg4pflnnks72fxwobvgv\gradle-8.12\lib\agents\gradle-instrumentation-agent-8.12.jar org.gradle.launcher.daemon.bootstrap.GradleDaemon 8.12
+Successfully started process 'Gradle build daemon'
+An attempt to start the daemon took 1.56 secs.
+The client will now receive all logging from the daemon (pid: 26436). The daemon log file: C:\Users\Pnut and his BF\.gradle\daemon\8.12\daemon-26436.out.log
+Daemon will be stopped at the end of the build 
+Using 16 worker leases.
+Received JVM installation metadata from 'C:\Program Files\Eclipse Adoptium\jdk-21.0.7.6-hotspot': {JAVA_HOME=C:\Program Files\Eclipse Adoptium\jdk-21.0.7.6-hotspot, JAVA_VERSION=21.0.7, JAVA_VENDOR=Eclipse Adoptium, RUNTIME_NAME=OpenJDK Runtime Environment, RUNTIME_VERSION=21.0.7+6-LTS, VM_NAME=OpenJDK 64-Bit Server VM, VM_VERSION=21.0.7+6-LTS, VM_VENDOR=Eclipse Adoptium, OS_ARCH=amd64}
+Watching the file system is configured to be enabled if available
+Not watching D:\claude\reaper-scythe-mod since the file system is not supported
+File system watching is active
+Starting Build
+Settings evaluated using settings file 'D:\claude\reaper-scythe-mod\settings.gradle'.
+Projects loaded. Root project using build file 'D:\claude\reaper-scythe-mod\build.gradle'.
+Included projects: [root project 'reaper-scythe']
+
+> Configure project :
+Evaluating root project 'reaper-scythe' using build file 'D:\claude\reaper-scythe-mod\build.gradle'.
+Resolved plugin [id: 'fabric-loom', version: '1.10-SNAPSHOT']
+Resolved plugin [id: 'maven-publish']
+Fabric Loom: 1.10.5
+(kotlin.metadata.jvm.KotlinClassMetadata) with version (2.0.21-release-482) was loaded from (/C:/Users/Pnut%20and%20his%20BF/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-metadata-jvm/2.0.21/dd8294df485f71ba735d14173a286e3f3eef44f9/kotlin-metadata-jvm-2.0.21.jar)
+(org.objectweb.asm.ClassVisitor) with version (9.7.1) was loaded from (/C:/Users/Pnut%20and%20his%20BF/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm/9.7.1/f0ed132a49244b042cd0e15702ab9f2ce3cc8436/asm-9.7.1.jar)
+(org.objectweb.asm.tree.analysis.Analyzer) with version (9.7.1) was loaded from (/C:/Users/Pnut%20and%20his%20BF/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-analysis/9.7.1/f97a3b319f0ed6a8cd944dc79060d3912a28985f/asm-analysis-9.7.1.jar)
+(org.objectweb.asm.commons.ClassRemapper) with version (9.7.1) was loaded from (/C:/Users/Pnut%20and%20his%20BF/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-commons/9.7.1/406c6a2225cfe1819f102a161e54cc16a5c24f75/asm-commons-9.7.1.jar)
+(org.objectweb.asm.tree.ClassNode) with version (9.7.1) was loaded from (/C:/Users/Pnut%20and%20his%20BF/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-tree/9.7.1/3a53139787663b139de76b627fca0084ab60d32c/asm-tree-9.7.1.jar)
+(org.objectweb.asm.util.ASMifier) with version (9.7.1) was loaded from (/C:/Users/Pnut%20and%20his%20BF/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-util/9.7.1/9e23359b598ec6b74b23e53110dd5c577adf2243/asm-util-9.7.1.jar)
+(com.google.gson.Gson) with version (null) was loaded from (/C:/Users/Pnut%20and%20his%20BF/.gradle/caches/modules-2/files-2.1/com.google.code.gson/gson/2.10.1/b3add478d4382b78ea20b1671390a858002feb6c/gson-2.10.1.jar)
+(com.google.common.base.Preconditions) with version (null) was loaded from (/C:/Users/Pnut%20and%20his%20BF/.gradle/caches/modules-2/files-2.1/com.google.guava/guava/33.0.0-jre/161ba27964a62f241533807a46b8711b13c1d94b/guava-33.0.0-jre.jar)
+(org.apache.commons.io.FileUtils) with version (2.15.1) was loaded from (/C:/Users/Pnut%20and%20his%20BF/.gradle/caches/modules-2/files-2.1/commons-io/commons-io/2.15.1/f11560da189ab563a5c8e351941415430e9304ea/commons-io-2.15.1.jar)
+Previous process has disowned the lock due to abrupt termination.
+Found existing cache lock file (ACQUIRED_PREVIOUS_OWNER_DISOWNED), rebuilding loom cache. This may have been caused by a failed or canceled build.
+:Extracting server jar from bootstrap
+:merging jars
+:extracting yarn-1.21.11+build.6-v2.jar
+sourcesJar task was not found, not remapping sources
+
+[Incubating] Problems report is available at: file:///D:/claude/reaper-scythe-mod/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.12/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+Watched directory hierarchies: []
